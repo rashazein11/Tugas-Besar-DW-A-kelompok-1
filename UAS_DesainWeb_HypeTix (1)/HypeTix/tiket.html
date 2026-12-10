@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pesan Tiket | HypeTix</title>
+  <meta name="description" content="Form pemesanan tiket konser HypeTix.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Righteous&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-hype sticky-top" aria-label="Navigasi utama">
+      <div class="container">
+        <a class="brand navbar-brand" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/></svg><span>Hype<b>Tix</b></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-lg-1"><li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li><li class="nav-item"><a class="nav-link" href="konser.html">Konser</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="tiket.html">Pesan Tiket</a></li><li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li></ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="konten">
+    <section class="page-head">
+      <div class="container">
+        <h1>Pesan Tiket</h1>
+        <p class="text-muted-2 mb-0">Isi data di bawah, lalu cek daftar harga di samping.</p>
+      </div>
+    </section>
+    <section class="section pt-3">
+      <div class="container">
+        <div class="alert alert-info" role="alert">Semua kolom bertanda <strong>*</strong> wajib diisi. Maksimal 6 tiket per pesanan.</div>
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <form id="formTiket" class="panel" action="terima-kasih.html" method="get">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nama" class="form-label">Nama lengkap *</label>
+                  <input type="text" class="form-control" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required minlength="3" autocomplete="name">
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email *</label>
+                  <input type="email" class="form-control" id="email" name="email" placeholder="nama@email.com" required autocomplete="email">
+                </div>
+                <div class="col-12">
+                  <label for="event" class="form-label">Konser *</label>
+                  <select class="form-select" id="event" name="event" required><option value="" selected disabled>Pilih konser</option><option value="neon-nights">Neon Nights Festival (16 Januari 2027)</option><option value="sunset-echo">Sunset Echo Live (6 Februari 2027)</option><option value="indie-fest">Jakarta Indie Fest (27 Februari 2027)</option><option value="rock-arena">Rock The Arena (13 Maret 2027)</option><option value="acoustic-garden">Acoustic Garden Sessions (3 April 2027)</option><option value="hiphop-block">Hip-Hop Block Party (24 April 2027)</option></select>
+                </div>
+                <div class="col-12">
+                  <fieldset>
+                    <legend class="form-label fs-6">Jenis tiket *</legend>
+                    <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="jenis" id="jReg" value="Regular" required checked><label class="form-check-label" for="jReg">Regular</label></div>
+                    <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="jenis" id="jVip" value="VIP"><label class="form-check-label" for="jVip">VIP</label></div>
+                    <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="jenis" id="jVvip" value="VVIP"><label class="form-check-label" for="jVvip">VVIP</label></div>
+                  </fieldset>
+                </div>
+                <div class="col-md-4">
+                  <label for="jumlah" class="form-label">Jumlah tiket *</label>
+                  <input type="number" class="form-control" id="jumlah" name="jumlah" min="1" max="6" value="1" required>
+                </div>
+                <div class="col-12">
+                  <label for="catatan" class="form-label">Catatan (opsional)</label>
+                  <textarea class="form-control" id="catatan" name="catatan" rows="3" placeholder="Contoh: butuh kursi dekat pintu keluar"></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="setuju" name="setuju" required>
+                    <label class="form-check-label" for="setuju">Saya menyetujui syarat dan ketentuan pembelian tiket. *</label>
+                  </div>
+                </div>
+                <div class="col-12"><button type="submit" class="btn-hype">Kirim Pesanan</button></div>
+              </div>
+            </form>
+          </div>
+          <div class="col-lg-5">
+            <aside class="panel summary" aria-label="Daftar harga">
+              <h2 class="h4 mb-3">Daftar Harga</h2>
+              <div class="table-responsive">
+                <table class="table table-sm align-middle mb-3">
+                  <thead><tr><th scope="col">Konser</th><th scope="col">Regular</th><th scope="col">VIP</th><th scope="col">VVIP</th></tr></thead>
+                  <tbody><tr><td>Neon Nights Festival</td><td>Rp 350.000</td><td>Rp 700.000</td><td>Rp 1.050.000</td></tr><tr><td>Sunset Echo Live</td><td>Rp 275.000</td><td>Rp 550.000</td><td>Rp 825.000</td></tr><tr><td>Jakarta Indie Fest</td><td>Rp 200.000</td><td>Rp 400.000</td><td>Rp 600.000</td></tr><tr><td>Rock The Arena</td><td>Rp 400.000</td><td>Rp 800.000</td><td>Rp 1.200.000</td></tr><tr><td>Acoustic Garden Sessions</td><td>Rp 150.000</td><td>Rp 300.000</td><td>Rp 450.000</td></tr><tr><td>Hip-Hop Block Party</td><td>Rp 300.000</td><td>Rp 600.000</td><td>Rp 900.000</td></tr></tbody>
+                </table>
+              </div>
+              <p class="small text-muted-2 mb-0">Harga per tiket. VIP 2x dan VVIP 3x harga Regular.</p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-5">
+          <p class="brand fs-4 mb-2">Hype<span class="text-success">Tix</span></p>
+          <p class="text-muted-2">Informasi dan pemesanan tiket konser serta event musik. Data event pada website ini fiktif untuk keperluan tugas UAS Desain Web.</p>
+        </div>
+        <div class="col-6 col-md-3">
+          <h2 class="h6 fw-bold">Halaman</h2>
+          <ul><li><a href="index.html">Beranda</a></li><li><a href="konser.html">Konser</a></li><li><a href="tiket.html">Pesan Tiket</a></li><li><a href="tentang.html">Tentang</a></li></ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h2 class="h6 fw-bold">Kontak</h2>
+          <ul><li>halo@hypetix.example</li><li>Senin - Jumat, 09.00 - 17.00 WIB</li></ul>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <p class="small text-muted-2 mb-0">&copy; 2026 HypeTix. UAS Desain Web, Teknik Informatika, Universitas Pancasila.</p>
+    </div>
+  </footer>
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+</body>
+</html>
