@@ -1,0 +1,20 @@
+# =====================================================================
+# .gitignore — HypeTix (UAS Desain Web, Kelompok 1)
+#
+# Cakupan repositori: website statis (HTML5 + CSS + Bootstrap 5),
+# aset gambar, screenshot hasil uji, dan README.
+# Berkas di luar cakupan tersebut diabaikan.
+# =====================================================================
+
+# ---- Berkas sistem operasi ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---- Konfigurasi editor/IDE (bukan bagian website) ----
+.vscode/
+.idea/
+
+# ---- Berkas sementara & log ----
+*.log
+*.tmp
